@@ -37,12 +37,6 @@ Your character's appearance and behavior change as you improve your habits.
 
 Habit Buddy incorporates AI-powered features to make habit tracking more interactive and personalized through intelligent suggestions and character interactions.
 
-## Technologies
-
-- Flutter
-- Dart
-- AI Integration
-- Git & GitHub
 
 ## Hackathon
 
